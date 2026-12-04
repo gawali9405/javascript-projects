@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Application</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <header class="header flex">
+      <div class="logo flex">
+        <i class="fa-solid fa-graduation-cap logo-icon"></i>
+
+        <div class="brand-info">
+          <h1 class="brand-title">Quiz App</h1>
+          <p class="brand-subtitle">Test Your Knowledge</p>
+        </div>
+      </div>
+
+      <div class="menu">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <nav class="navbar flex">
+        <p class="nav-item">Learn</p>
+
+        <p class="nav-item">
+          <i class="fa-solid fa-circle nav-icon"></i>
+          Practice
+        </p>
+
+        <p class="nav-item">
+          <i class="fa-solid fa-circle nav-icon"></i>
+          Excel
+        </p>
+
+        <i class="fa-solid fa-book-open nav-book-icon"></i>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <div class="hero-image">
+          <img
+            src="./assets/images/hero.png"
+            alt="Graduation cap on a stack of books"
+          />
+        </div>
+        <div class="hero-content">
+          <h1>
+            Welcome to <br />
+            Quiz Application!
+          </h1>
+          <p>
+            Answer the questions and <br />
+            see how well you perform.
+          </p>
+
+          <div class="hero-message">
+            <img src="./assets/images/trophy.png" alt="trophy image" />
+            <div>
+              <h3>Good Luck!</h3>
+              <p>You can do it. Give it your best!</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="student-progress">
+        <div class="progress-steps flex">
+          <div class="step active">
+            <p class="step-number">1</p>
+            <p class="step-title">Your Details</p>
+          </div>
+
+          <span class="step-line"></span>
+
+          <div class="step">
+            <p class="step-number">2</p>
+            <p class="step-title">Start Quiz</p>
+          </div>
+
+          <span class="step-line"></span>
+
+          <div class="step">
+            <p class="step-number">3</p>
+            <p class="step-title">View Result</p>
+          </div>
+        </div>
+        <hr />
+        <form class="student-form" id="studentForm">
+          <h2 class="form-title">
+            <i class="fa-solid fa-user"></i>
+            Student Information
+          </h2>
+
+          <p class="form-description">
+            Please fill in your details to start the Quiz.
+          </p>
+
+          <div class="input-group">
+            <i class="fa-regular fa-id-card input-icon"></i>
+            <input
+              type="text"
+              class="form-input"
+              id="studentId"
+              name="studentId"
+              placeholder="Enter Student ID"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <i class="fa-solid fa-user input-icon"></i>
+            <input
+              type="text"
+              class="form-input"
+              id="studentName"
+              name="studentName"
+              placeholder="Full Name"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <i class="fa-solid fa-book input-icon"></i>
+
+            <select class="form-input" name="course" required>
+              <option value="" disabled selected>Select Course</option>
+              <option value="frontend">Frontend Development</option>
+              <option value="backend">Backend Development</option>
+              <option value="fullstack">Full Stack Development</option>
+              <option value="python">Python Programming</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <i class="fa-solid fa-building input-icon"></i>
+
+            <select class="form-input" name="department" required>
+              <option value="" disabled selected>Select Department</option>
+              <option value="computer-science">Computer Science</option>
+              <option value="information-technology">
+                Information Technology
+              </option>
+              <option value="mechanical">Mechanical Engineering</option>
+              <option value="civil">Civil Engineering</option>
+              <option value="electrical">Electrical Engineering</option>
+              <option value="electronics">Electronics Engineering</option>
+            </select>
+          </div>
+          <button type="submit" class="start-quiz-btn">
+            <i class="fa-solid fa-play"></i>
+            Start Quiz
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>

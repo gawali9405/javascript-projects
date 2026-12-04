@@ -1,0 +1,615 @@
+
+/* ========================================
+   1. GOOGLE FONTS
+======================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+
+
+/* ========================================
+   2. RESET AND GLOBAL STYLES
+======================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f7ff;
+  color: #333333;
+}
+
+/* Reusable Flexbox Utility */
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+/* ========================================
+   3. HEADER SECTION
+======================================== */
+
+.header {
+  background: linear-gradient(135deg, #5945b5, #392584);
+  color: #ffffff;
+  padding: 12px 40px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo */
+
+.logo {
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 42px;
+  color: #f5c542;
+}
+
+.brand-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.brand-subtitle {
+  font-size: 11px;
+  color: #d8d2ef;
+}
+
+/* Navigation */
+
+.navbar {
+  gap: 30px;
+}
+
+.nav-item {
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-icon {
+  font-size: 7px;
+  margin-right: 5px;
+  color: #f5c542;
+}
+
+.nav-book-icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Mobile Menu Icon */
+
+.menu {
+  display: none;
+}
+
+
+/* ========================================
+   4. MAIN LAYOUT
+======================================== */
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+  padding: 30px 5%;
+}
+
+
+/* ========================================
+   5. HERO SECTION
+======================================== */
+
+.hero {
+  width: 100%;
+  min-height: 400px;
+  border-radius: 16px;
+  padding: 20px;
+
+  /* Hero Background Image */
+  background-image: url("../assets/images/herobg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Hero Illustration */
+
+.hero-image {
+  width: 100%;
+}
+
+.hero-image img {
+  width: 30%;
+  margin: 20px auto;
+  display: block;
+}
+
+
+/* ========================================
+   6. HERO CONTENT
+======================================== */
+
+.hero-content {
+  text-align: center;
+}
+
+/* Hero Heading */
+
+.hero-content h1 {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  line-height: 1.3;
+  color: #ffffff;
+  margin-bottom: 15px;
+  text-shadow: 0 2px 8px rgba(57, 37, 132, 0.2);
+
+  /* Heading Animation */
+  animation: fadeInUp 1s ease-out;
+}
+
+/* Hero Description */
+
+.hero-content > p {
+  font-size: 15px;
+  font-weight: 500;
+  color: #f5f0ff;
+  line-height: 1.7;
+  letter-spacing: 0.8px;
+}
+
+
+/* ========================================
+   7. HERO MESSAGE / GOOD LUCK
+======================================== */
+
+.hero-message {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 10px;
+
+  width: fit-content;
+  margin: 95px auto 0;
+  padding: 2px 20px;
+
+  background-color: transparent;
+  border: 1px solid rgb(213, 215, 215);
+  border-radius: 12px;
+}
+
+/* Trophy Image */
+
+.hero-message img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  flex-shrink: 0;
+
+  /* Trophy Animation */
+  animation: zoom 1.5s ease-in-out infinite;
+}
+
+/* Good Luck Heading */
+
+.hero-message h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+/* Good Luck Description */
+
+.hero-message p {
+  font-size: 13px;
+  color: #f5f0ff;
+  line-height: 1.5;
+  margin: 0;
+}
+
+
+/* ========================================
+   8. ANIMATIONS
+======================================== */
+
+/* Hero Heading Animation */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Trophy Zoom Animation */
+
+@keyframes zoom {
+  0% {
+    transform: scale(0.85);
+  }
+
+  50% {
+    transform: scale(1.15);
+  }
+
+  100% {
+    transform: scale(0.85);
+  }
+}
+
+
+/* ========================================
+   9. STUDENT PROGRESS SECTION
+======================================== */
+
+.student-progress {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 25px 30px;
+
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Progress Steps Container */
+
+.progress-steps {
+  margin: 0 10%;
+}
+
+/* Individual Step */
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Step Number */
+
+.step-number {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  background: #b1b1b3;
+  color: #ffffff;
+
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Step Title */
+
+.step-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: gray;
+  white-space: nowrap;
+}
+
+/* Active Step */
+
+.active .step-number {
+  background: #5945b5;
+}
+
+.active .step-title {
+  color: #5945b5;
+}
+
+/* Connecting Lines */
+
+.step-line {
+  height: 2px;
+  flex: 1;
+  background: #dcd8ef;
+  margin-bottom: 25px;
+}
+
+/* Horizontal Divider */
+
+.student-progress hr {
+  border: none;
+  height: 1px;
+  background-color: #e5e1f0;
+  margin: 25px 0;
+}
+
+
+/* ========================================
+   10. STUDENT INFORMATION FORM
+======================================== */
+
+.student-form {
+  width: 100%;
+}
+
+/* Form Heading */
+
+.form-title {
+  font-size: 22px;
+  color: #5945b5;
+  margin-bottom: 8px;
+}
+
+.form-title i {
+  color: #5945b5;
+}
+
+/* Form Description */
+
+.form-description {
+  color: #777777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+
+/* ========================================
+   11. INPUT FIELDS
+======================================== */
+
+/* Input Wrapper */
+
+.input-group {
+  position: relative;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Input Icons */
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  color: #5945b5;
+  font-size: 19px;
+
+  /* Prevent Icon From Blocking Input Clicks */
+  pointer-events: none;
+}
+
+/* Common Input and Select Styles */
+
+.form-input {
+  width: 100%;
+  padding: 14px 25px 14px 50px;
+
+  border: 1px solid #d3d3d3;
+  border-radius: 8px;
+  outline: none;
+
+  font-family: inherit;
+  font-size: 15px;
+  background-color: #ffffff;
+
+  transition: 0.3s ease;
+}
+
+/* Text Input Cursor */
+
+input.form-input {
+  cursor: text;
+}
+
+/* Select Cursor */
+
+select.form-input {
+  cursor: pointer;
+}
+
+/* Input Focus Effect */
+
+.form-input:focus {
+  border-color: #5945b5;
+  box-shadow: 0 0 0 3px rgba(89, 69, 181, 0.1);
+}
+
+/* Placeholder */
+
+.form-input::placeholder {
+  font-size: 16px;
+  color: #888888;
+}
+
+ select.form-input:invalid {
+  color: #888888;
+}
+
+/* ========================================
+   12. START QUIZ BUTTON
+======================================== */
+
+.start-quiz-btn {
+  width: 100%;
+  padding: 15px;
+
+  background: linear-gradient(135deg, #5945b5, #392584);
+  color: #ffffff;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 16px;
+  font-weight: 600;
+  font-family: inherit;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Button Hover Effect */
+
+.start-quiz-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(89, 69, 181, 0.3);
+}
+
+/* Button Click Effect */
+
+.start-quiz-btn:active {
+  transform: translateY(0);
+}
+
+
+/* ========================================
+   13. TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+  /* Header */
+
+  .header {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+
+  .menu {
+    display: block;
+    font-size: 22px;
+    cursor: pointer;
+  }
+
+  .navbar {
+    display: none;
+  }
+
+  .logo-icon {
+    font-size: 32px;
+  }
+
+  .brand-title {
+    font-size: 16px;
+  }
+
+  .brand-subtitle {
+    font-size: 9px;
+  }
+
+  /* Main Layout */
+
+  .main {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 20px 16px;
+  }
+
+  /* Hero Section */
+
+  .hero {
+    min-height: 400px;
+  }
+
+  .hero-image img {
+    width: 120px;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  /* Good Luck Message */
+
+  .hero-message {
+    margin-top: 50px;
+  }
+
+  /* Student Progress */
+
+  .student-progress {
+    max-width: none;
+    padding: 20px 16px;
+  }
+
+  .progress-steps {
+    margin: 0;
+  }
+
+  .step-title {
+    font-size: 11px;
+  }
+
+  .step-number {
+    width: 36px;
+    height: 36px;
+  }
+
+  /* Form */
+
+  .form-title {
+    font-size: 20px;
+  }
+}
+
+
+/* ========================================
+   14. SMALL MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 480px) {
+
+  /* Hero Image */
+
+  .hero-image img {
+    width: 25%;
+  }
+
+  /* Hero Content */
+
+  .hero-content h1 {
+    font-size: 25px;
+  }
+
+  .hero-content > p {
+    font-size: 12px;
+  }
+
+  /* Good Luck Message */
+
+  .hero-message {
+    flex-direction: column;
+    text-align: center;
+    margin-top: 10px;
+    border: none;
+  }
+
+  /* Form */
+
+  .form-input::placeholder {
+    font-size: 13px;
+  }
+
+  .start-quiz-btn {
+    font-size: 12px;
+  }
+} 
+ 
