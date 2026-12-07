@@ -328,8 +328,7 @@ The following are potential enhancements, not implemented project features:
 ## Author Information
 
 - GitHub: [gawali9405](https://github.com/gawali9405)
-- Repository: [gawali9405/javascript-projects](https://github.com/gawali9405/javascript-projects)
-- Additional author name or contact details: Not specified in the project
+- Repository: [gawali9405/javascript-projects](https://github.com/gawali9405/javascript-projects) 
 
 ## License
 
