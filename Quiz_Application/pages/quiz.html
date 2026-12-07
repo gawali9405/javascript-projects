@@ -52,21 +52,35 @@
 
     <section class="progress flex">
       <div class="question-count">
-        Question <span>3</span> of <span>10</span>
+        Question <span id="currentQuestion">1</span> of
+        <span id="totalQuestions">10</span>
       </div>
 
       <div class="progress-bar">
-        <input type="range" min="0" max="100" value="30"   />
+        <input type="range" id="progressRange" min="0" max="100" value="0" />
       </div>
 
-      <div class="progress-percentage">30% Complete</div>
+      <div class="progress-percentage" id="progressPercentage">0% Complete</div>
     </section>
 
     <!-- ================= MA=IN CONTENT ================= -->
 
-    <main class="main">
+    <main class="main question-section">
       <!-- Quiz content will go here -->
+
+      <h3 id="question">Loading question...</h3>
+
+      <div id="options"></div>
+
+      <div class="buttons">
+        <button id="prevBtn">Previous</button>
+        <button id="nextBtn">Next</button>
+      </div>
     </main>
+    <p class="quiz-tip">
+      <i class="fa-solid fa-lightbulb"></i>
+      Tip: Read each question carefully before selecting your answer.
+    </p>
     <script src="../js/questions.js"></script>
   </body>
 </html>

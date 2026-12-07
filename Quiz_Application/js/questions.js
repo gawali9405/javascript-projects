@@ -1,16 +1,6 @@
 let questions = [];
-
-async function fetchData() {
-  let response = await fetch(
-    "https://opentdb.com/api.php?amount=10&type=multiple",
-  );
-  response = await response.json();
-  console.log(response);
-  return response;
-}
-
-fetchData();
-
+let currentIndex = 0;
+let userAnswers = [];
 let time = 599;
 
 setInterval(() => {
@@ -23,3 +13,119 @@ setInterval(() => {
 
   time--;
 }, 1000);
+
+// Fetch questions from API
+async function fetchData() {
+  let response = await fetch(
+    "https://opentdb.com/api.php?amount=10&type=multiple",
+  );
+
+  response = await response.json();
+
+  return response.results;
+}
+
+// Start quiz
+async function startQuiz() {
+  questions = await fetchData();
+  showQuestion();
+}
+
+// Decode HTML special characters
+function decodeHTML(value) {
+  let textarea = document.createElement("textarea");
+  textarea.innerHTML = value;
+  return textarea.value;
+}
+
+// Display question and options
+function showQuestion() {
+  let question = questions[currentIndex];
+
+  // Display question
+  document.getElementById("question").innerText =
+    `${currentIndex + 1}. ${decodeHTML(question.question)}`;
+
+  // Combine four options
+  let options = [...question.incorrect_answers, question.correct_answer];
+
+  // Shuffle options
+  options.sort(() => Math.random() - 0.5);
+
+  // Display options
+  document.getElementById("options").innerHTML = options
+    .map((option) => {
+      return `
+        <label>
+          <input
+            type="radio"
+            name="answer"
+            value="${encodeURIComponent(option)}"
+          >
+          ${decodeHTML(option)}
+        </label>
+      `;
+    })
+    .join("");
+
+  // Restore previously selected answer
+  let selectedAnswer = userAnswers[currentIndex];
+
+  if (selectedAnswer !== undefined) {
+    document.querySelector(
+      `input[value="${encodeURIComponent(selectedAnswer)}"]`,
+    ).checked = true;
+  }
+
+  // Save selected answer
+  document.querySelectorAll('input[name="answer"]').forEach((input) => {
+    input.addEventListener("change", () => {
+      userAnswers[currentIndex] = decodeURIComponent(input.value);
+    });
+  });
+
+  // Previous button
+  document.getElementById("prevBtn").disabled = currentIndex === 0;
+
+  // Next / Submit button
+  document.getElementById("nextBtn").innerText =
+    currentIndex === questions.length - 1 ? "Submit" : "Next";
+
+  updateProgress();
+}
+
+// Previous button event
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (currentIndex > 0) {
+    currentIndex--;
+    showQuestion();
+  }
+});
+
+// Next / Submit button event
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (currentIndex < questions.length - 1) {
+    currentIndex++;
+    showQuestion();
+  } else {
+    confirm("Are you sure you want to submit the quiz?");
+    window.location.href = "../pages/result.html";
+  }
+});
+
+function updateProgress() {
+  let currentQuestion = currentIndex + 1;
+  let totalQuestions = questions.length;
+
+  let percentage = (currentQuestion / totalQuestions) * 100;
+
+  document.getElementById("currentQuestion").innerText = currentQuestion;
+
+  document.getElementById("totalQuestions").innerText = totalQuestions;
+  document.getElementById("progressRange").value = percentage;
+  document.getElementById("progressPercentage").innerText =
+    `${Math.round(percentage)}% Complete`;
+}
+
+// Initialize quiz
+startQuiz();
