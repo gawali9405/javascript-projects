@@ -1,10 +1,72 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Quiz Questions</title>
+
+    <link rel="stylesheet" href="../css/quiz.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="header flex">
+      <!-- Logo Section -->
+      <div class="logo flex">
+        <i class="fa-solid fa-graduation-cap logo-icon"></i>
+
+        <div class="brand-info">
+          <h1 class="brand-title">Quiz App</h1>
+          <p class="brand-subtitle">Test Your Knowledge</p>
+        </div>
+      </div>
+
+      <!-- Header Right Section -->
+      <div class="header-right flex">
+        <!-- Student Information -->
+        <div class="student-info flex">
+          <i class="fa-solid fa-circle-user student-icon"></i>
+
+          <p class="student-greeting">Hi, <span id="user">Sandip</span></p>
+
+          <i class="fa-solid fa-angle-down dropdown-icon"></i>
+        </div>
+
+        <!-- Quiz Timer -->
+        <div class="quiz-timer flex">
+          <i class="fa-solid fa-alarm-clock timer-icon"></i>
+
+          <span id="timer">00:00:00</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="progress flex">
+      <div class="question-count">
+        Question <span>3</span> of <span>10</span>
+      </div>
+
+      <div class="progress-bar">
+        <input type="range" min="0" max="100" value="30"   />
+      </div>
+
+      <div class="progress-percentage">30% Complete</div>
+    </section>
+
+    <!-- ================= MA=IN CONTENT ================= -->
+
+    <main class="main">
+      <!-- Quiz content will go here -->
+    </main>
+    <script src="../js/questions.js"></script>
+  </body>
 </html>

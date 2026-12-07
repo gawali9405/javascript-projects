@@ -1,0 +1,398 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+
+/* ========================================
+   2. RESET AND GLOBAL STYLES
+======================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f7ff;
+  color: #333333;
+}
+
+/* Reusable Flexbox Utility */
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ========================================
+   3. HEADER SECTION
+======================================== */
+
+.header {
+  width: 100%;
+  background: linear-gradient(135deg, #5945b5, #392584);
+  color: #ffffff;
+  padding: 12px 40px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo */
+
+.logo {
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 42px;
+  color: #f5c542;
+}
+
+.brand-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.brand-subtitle {
+  font-size: 11px;
+  color: #d8d2ef;
+}
+
+/* ========================================
+   4. HEADER RIGHT SECTION
+======================================== */
+
+.header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 30px;
+}
+
+/* Mobile Menu Icon */
+
+.menu {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ========================================
+   5. STUDENT INFORMATION
+======================================== */
+
+.student-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.student-icon {
+  font-size: 26px;
+  color: #ffffff;
+}
+
+.student-greeting {
+  font-size: 16px;
+  color: rgb(217, 214, 214);
+}
+
+#user {
+  padding-left: 5px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.dropdown-icon {
+  font-size: 14px;
+  color: #b0abc7;
+  cursor: pointer;
+}
+
+/* ========================================
+   6. QUIZ TIMER
+======================================== */
+
+.quiz-timer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  background-color: rgba(46, 84, 173, 0.5);
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 25px;
+}
+
+.timer-icon {
+  font-size: 20px;
+  color: #f5c542;
+}
+  
+ /* ========================================
+   7. QUIZ PROGRESS SECTION
+======================================== */
+
+.progress {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+
+    width: 90%;
+    margin: 25px auto;
+    padding: 18px 25px;
+
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.question-count {
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.question-count span {
+    color: #5945b5;
+    font-weight: 700;
+}
+
+.progress-bar {
+    flex: 1; 
+}
+
+.progress-bar input {
+    width: 100%;
+    height: 8px;
+    accent-color:#5945b5;
+}
+
+.progress-percentage {
+    color: #5945b5;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* ========================================
+   7. MAIN LAYOUT
+======================================== */
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+  padding: 30px 5%;
+}
+
+/* ========================================
+   8. TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 768px) {
+  /* Header */
+  .header {
+    padding: 12px 20px;
+    position: relative;
+  }
+
+  /* Logo */
+  .logo {
+    gap: 8px;
+  }
+
+  .logo-icon {
+    font-size: 30px;
+  }
+
+  .brand-title {
+    font-size: 20px;
+  }
+
+  .brand-subtitle {
+    font-size: 10px;
+  }
+
+  /* Header Right */
+  .header-right {
+    gap: 15px;
+  }
+
+  /* Menu */
+  .menu {
+    display: block;
+  }
+
+  /* Student Information */
+  .student-icon {
+    font-size: 22px;
+  }
+
+  .student-greeting {
+    font-size: 13px;
+  }
+
+  .dropdown-icon {
+    font-size: 12px;
+  }
+
+  /* Timer */
+  .quiz-timer {
+    gap: 6px;
+    font-size: 13px;
+    position: absolute;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #392584;
+  }
+
+  .timer-icon {
+    font-size: 17px;
+  }
+
+  /* Progress Section */
+  .progress {
+    margin:60px auto;
+    width: 94%;
+    padding: 12px 15px;
+    gap: 12px;
+  }
+
+  .question-count {
+    font-size: 12px;
+  }
+
+  .progress-bar {
+    flex: 1;
+  }
+
+  .progress-bar input {
+    width: 100%;
+    height: 7px;
+  }
+
+  .progress-percentage {
+    font-size: 12px;
+  }
+
+  /* Main */
+  .main {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 4%;
+  }
+}
+/* ========================================
+   9. SMALL MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 480px) {
+  /* Header */
+  .header {
+    padding: 8px 10px;
+  }
+
+  /* Logo */
+  .logo {
+    gap: 5px;
+  }
+
+  .logo-icon {
+    font-size: 20px;
+  }
+
+  .brand-title {
+    font-size: 14px;
+  }
+
+  .brand-subtitle {
+    font-size: 7px;
+  }
+
+  /* Header Right */
+  .header-right {
+    gap: 7px;
+  }
+
+  /* Menu */
+  .menu {
+    font-size: 16px;
+  }
+
+  /* Student Information */
+  .student-info {
+    gap: 4px;
+  }
+
+  .student-icon {
+    font-size: 15px;
+  }
+
+  .student-greeting {
+    font-size: 9px;
+  }
+
+  #user {
+    padding-left: 2px;
+    font-size: 9px;
+  }
+
+  .dropdown-icon {
+    font-size: 8px;
+  }
+
+  /* Timer */
+  .quiz-timer {
+    gap: 5px;
+    font-size: 9px;
+    position: absolute;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #392584;
+    padding: 6px 10px;
+  }
+
+  .timer-icon {
+    font-size: 12px;
+  }
+
+  /* Main */
+  .main {
+    padding: 12px 3%;
+    gap: 12px;
+  }
+
+  /* Progress Section */
+.progress {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Question Count */
+.question-count {
+    font-size: 10px;
+}
+
+/* Progress Bar */
+.progress-bar {
+    flex-basis: 100%;
+    order: 3;
+}
+
+.progress-bar input {
+    width: 100%;
+    height: 6px;
+    accent-color: blue;
+}
+
+/* Percentage */
+.progress-percentage {
+    font-size: 10px;
+}
+}

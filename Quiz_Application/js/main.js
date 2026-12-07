@@ -1,17 +1,13 @@
-const studentForm = document.getElementById("studentForm");
+document.querySelector("#studentForm").addEventListener("submit", (e) => {
+    e.preventDefault();
 
-studentForm.addEventListener("submit", function (event) {
-  event.preventDefault();
+    let studentId = document.querySelector("#studentId").value;
+    let studentName = document.querySelector("#studentName").value;
 
-  // Get student details
-  const studentId = document.getElementById("studentId").value;
-  const studentName = document.getElementById("studentName").value;
+    localStorage.setItem("studentId", studentId);
+    localStorage.setItem("studentName", studentName);
 
-  // Store student details
-  localStorage.setItem("studentId", studentId);
-  localStorage.setItem("studentName", studentName);
+    e.target.reset()
 
-  studentForm.reset();
-
-  window.location.href = "./pages/quiz.html";
+    window.location.href = "../quiz.html";
 });
