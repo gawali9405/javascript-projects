@@ -3,6 +3,11 @@ let currentIndex = 0;
 let userAnswers = [];
 let time = 599;
 
+
+let studentName = localStorage.getItem("studentName");
+
+document.getElementById("user").innerText = studentName || "Student";
+
 setInterval(() => {
   let hours = Math.floor(time / 3600);
   let minutes = Math.floor((time % 3600) / 60);
