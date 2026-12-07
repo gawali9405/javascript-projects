@@ -1,0 +1,218 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 90px;
+  padding: 15px 5%;
+  background: linear-gradient(135deg, #5945b5, #392584);
+  color: #ffffff;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.header .logo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.header .logo-icon {
+  font-size: 42px;
+  color: #f5c542;
+}
+
+.header .brand-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.header .brand-subtitle {
+  font-size: 11px;
+  color: #d8d2ef;
+}
+
+.header .header-right,
+.header .student-info,
+.header .navbar {
+  display: flex;
+  align-items: center;
+}
+
+.header .header-right {
+  justify-content: flex-end;
+  gap: 25px;
+}
+
+.header .student-info {
+  justify-content: flex-start;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.header .student-icon {
+  font-size: 22px;
+}
+
+.header .student-greeting {
+  font-size: 14px;
+}
+
+.header #user {
+  padding-left: 4px;
+  font-weight: 600;
+}
+
+.header .dropdown-icon {
+  font-size: 12px;
+}
+
+.header .quiz-timer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background-color: #392584;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.header .timer-icon {
+  font-size: 17px;
+  color: #f5c542;
+}
+
+.header .navbar {
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.header .nav-item {
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.header .nav-icon {
+  margin-right: 5px;
+  color: #f5c542;
+  font-size: 7px;
+}
+
+.header .nav-book-icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.header .menu {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  .header {
+    min-height: 90px;
+    padding: 12px 5%;
+  }
+
+  .header .logo-icon {
+    font-size: 32px;
+  }
+
+  .header .brand-title {
+    font-size: 18px;
+  }
+
+  .header .brand-subtitle {
+    font-size: 10px;
+  }
+
+  .header .header-right {
+    gap: 12px;
+  }
+
+  .header .student-info,
+  .header .student-greeting {
+    font-size: 12px;
+  }
+
+  .header .student-icon {
+    font-size: 19px;
+  }
+
+  .header .quiz-timer {
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+
+  .header .navbar {
+    display: none;
+  }
+
+  .header .menu {
+    display: block;
+    font-size: 22px;
+    cursor: pointer;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .header {
+    min-height: 75px;
+    padding: 12px 5%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .header .logo {
+    gap: 5px;
+  }
+
+  .header .logo-icon {
+    font-size: 20px;
+  }
+
+  .header .brand-title {
+    font-size: 14px;
+  }
+
+  .header .brand-subtitle {
+    font-size: 7px;
+  }
+
+  .header .header-right {
+    gap: 7px;
+  }
+
+  .header .student-info {
+    gap: 4px;
+    font-size: 9px;
+  }
+
+  .header .student-icon {
+    font-size: 15px;
+  }
+
+  .header .student-greeting {
+    font-size: 9px;
+  }
+
+  .header #user {
+    padding-left: 2px;
+    font-size: 9px;
+  }
+
+  .header .dropdown-icon {
+    font-size: 8px;
+  }
+
+  .header .quiz-timer {
+    gap: 5px;
+    padding: 6px 10px;
+    font-size: 9px;
+  }
+
+  .header .timer-icon {
+    font-size: 12px;
+  }
+}

@@ -23,86 +23,6 @@ body {
 }
 
 /* ========================================
-   HEADER
-======================================== */
-
-.header {
-  width: 100%;
-  padding: 15px 5%;
-  background-color: #5945b5;
-  color: #fff;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-/* Logo */
-
-.logo {
-  gap: 12px;
-}
-
-.logo-icon {
-  font-size: 32px;
-  color: goldenrod;
-}
-
-.brand-title {
-  font-size: 22px;
-  font-weight: 700;
-}
-
-.brand-subtitle {
-  font-size: 12px;
-  color: #e0dcf5;
-}
-
-/* Header Right */
-
-.header-right {
-  gap: 25px;
-}
-
-/* Student Information */
-
-.student-info {
-  gap: 8px;
-}
-
-.student-icon {
-  font-size: 22px;
-}
-
-.student-greeting {
-  font-size: 14px;
-}
-
-#user {
-  font-weight: 600;
-  padding-left: 4px;
-}
-
-.dropdown-icon {
-  font-size: 12px;
-}
-
-/* Timer */
-
-.quiz-timer {
-  gap: 8px;
-  padding: 8px 14px;
-  border-radius: 6px;
-  background-color: #392584;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.timer-icon {
-  font-size: 17px;
-  color: goldenrod;
-}
-
-/* ========================================
    PROGRESS SECTION
 ======================================== */
 
@@ -264,39 +184,6 @@ body {
 
 @media screen and (max-width: 768px) {
 
-  .header {
-    padding: 12px 3%;
-  }
-
-  .logo-icon {
-    font-size: 26px;
-  }
-
-  .brand-title {
-    font-size: 18px;
-  }
-
-  .brand-subtitle {
-    font-size: 10px;
-  }
-
-  .header-right {
-    gap: 12px;
-  }
-
-  .student-greeting {
-    font-size: 12px;
-  }
-
-  .student-icon {
-    font-size: 19px;
-  }
-
-  .quiz-timer {
-    font-size: 12px;
-    padding: 7px 10px;
-  }
-
   .progress,
   .main,
   .quiz-tip {
@@ -322,76 +209,6 @@ body {
 ======================================== */
 
 @media screen and (max-width: 480px) {
-
-  /* Header */
-
-  .header {
-    padding: 8px 10px;
-  }
-
-  /* Logo */
-
-  .logo {
-    gap: 5px;
-  }
-
-  .logo-icon {
-    font-size: 20px;
-  }
-
-  .brand-title {
-    font-size: 14px;
-  }
-
-  .brand-subtitle {
-    font-size: 7px;
-  }
-
-  /* Header Right */
-
-  .header-right {
-    gap: 7px;
-  }
-
-  /* Student Information */
-
-  .student-info {
-    gap: 4px;
-  }
-
-  .student-icon {
-    font-size: 15px;
-  }
-
-  .student-greeting {
-    font-size: 9px;
-  }
-
-  #user {
-    padding-left: 2px;
-    font-size: 9px;
-  }
-
-  .dropdown-icon {
-    font-size: 8px;
-  }
-
-  /* Timer */
-
-  .quiz-timer {
-    gap: 5px;
-    font-size: 9px;
-    position: absolute;
-    top: 65px;
-    left: 50%;
-    transform: translateX(-50%);
-    background-color: #392584;
-    padding: 6px 10px;
-  }
-
-  .timer-icon {
-    font-size: 12px;
-  }
 
   /* Main */
 

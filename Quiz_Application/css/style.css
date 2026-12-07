@@ -32,68 +32,6 @@ body {
 
 
 /* ========================================
-   3. HEADER SECTION
-======================================== */
-
-.header {
-  background: linear-gradient(135deg, #5945b5, #392584);
-  color: #ffffff;
-  padding: 12px 40px;
-  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
-}
-
-/* Logo */
-
-.logo {
-  gap: 12px;
-}
-
-.logo-icon {
-  font-size: 42px;
-  color: #f5c542;
-}
-
-.brand-title {
-  font-size: 24px;
-  font-weight: 600;
-}
-
-.brand-subtitle {
-  font-size: 11px;
-  color: #d8d2ef;
-}
-
-/* Navigation */
-
-.navbar {
-  gap: 30px;
-}
-
-.nav-item {
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-.nav-icon {
-  font-size: 7px;
-  margin-right: 5px;
-  color: #f5c542;
-}
-
-.nav-book-icon {
-  font-size: 20px;
-  cursor: pointer;
-}
-
-/* Mobile Menu Icon */
-
-.menu {
-  display: none;
-}
-
-
-/* ========================================
    4. MAIN LAYOUT
 ======================================== */
 
@@ -485,35 +423,6 @@ select.form-input {
 ======================================== */
 
 @media screen and (max-width: 768px) {
-
-  /* Header */
-
-  .header {
-    flex-wrap: wrap;
-    padding: 10px 20px;
-  }
-
-  .menu {
-    display: block;
-    font-size: 22px;
-    cursor: pointer;
-  }
-
-  .navbar {
-    display: none;
-  }
-
-  .logo-icon {
-    font-size: 32px;
-  }
-
-  .brand-title {
-    font-size: 16px;
-  }
-
-  .brand-subtitle {
-    font-size: 9px;
-  }
 
   /* Main Layout */
 

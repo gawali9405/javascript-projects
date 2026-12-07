@@ -1,11 +1,133 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    warwer
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="../css/result.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header flex">
+      <!-- Logo Section -->
+      <div class="logo flex">
+        <i class="fa-solid fa-graduation-cap logo-icon"></i>
+
+        <div class="brand-info">
+          <h1 class="brand-title">Quiz App</h1>
+          <p class="brand-subtitle">Test Your Knowledge</p>
+        </div>
+      </div>
+
+      <!-- Header Right Section -->
+      <div class="header-right flex">
+        <!-- Student Information -->
+        <div class="student-info flex">
+          <i class="fa-solid fa-circle-user student-icon"></i>
+
+          <p class="student-greeting">Hi, <span id="user">Sandip</span></p>
+
+          <i class="fa-solid fa-angle-down dropdown-icon"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Quiz Result Section -->
+    <main class="result-container">
+      <!-- Result Heading -->
+      <section class="result-heading">
+        <div class="trophy">
+          <img src="../assets/images/trophy.png" alt="Trophy" />
+        </div>
+
+        <div class="result-title">
+          <h1>Quiz Completed!</h1>
+          <p>Here are your results</p>
+        </div>
+      </section>
+
+      <!-- Score Summary -->
+      <section class="score-summary">
+        <div class="score-card">
+          <i class="fa-solid fa-circle-check correct-icon"></i>
+          <div>
+            <p>Total Questions</p>
+            <h2 id="totalQuestions">10</h2>
+          </div>
+        </div>
+
+        <div class="score-card">
+          <i class="fa-solid fa-circle-check correct-icon"></i>
+          <div>
+            <p>Correct Answers</p>
+            <h2 id="correctAnswers">8</h2>
+          </div>
+        </div>
+
+        <div class="score-card">
+          <i class="fa-solid fa-circle-xmark wrong-icon"></i>
+          <div>
+            <p>Wrong Answers</p>
+            <h2 id="wrongAnswers">2</h2>
+          </div>
+        </div>
+
+        <div class="score-card">
+          <i class="fa-solid fa-trophy trophy-icon"></i>
+          <div>
+            <p>Your Score</p>
+            <h2 id="score">80%</h2>
+            <span id="scoreDetails">(8 / 10)</span>
+            <br />
+            <span id="unansweredAnswers">0 unanswered</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feedback Message -->
+      <section class="feedback">
+        <h2 id="feedbackTitle">⭐ Great Job!</h2>
+        <p id="feedbackMessage">Keep learning and aim for a higher score next time.</p>
+      </section>
+
+      <!-- Question Review -->
+      <section class="question-review">
+        <div class="review-heading">
+          <h2>
+            <i class="fa-solid fa-rectangle-list"></i>
+            Question Review
+          </h2>
+
+          <div class="review-legend">
+            <span class="correct-text">● Correct</span>
+            <span class="wrong-text">● Wrong</span>
+            <span class="unanswered-text">● Not Answered</span>
+          </div>
+        </div>
+
+        <div id="reviewQuestions" aria-live="polite"></div>
+      </section>
+
+      <!-- Action Buttons -->
+      <section class="result-actions">
+        <button id="homeBtn">
+          <i class="fa-solid fa-house"></i>
+          Back to Home
+        </button>
+
+        <button id="retryBtn">
+          <i class="fa-solid fa-rotate-right"></i>
+          Try Again
+        </button>
+      </section>
+    </main>
+    <script src="../js/result.js"></script>
+  </body>
 </html>

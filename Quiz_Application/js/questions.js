@@ -108,8 +108,36 @@ document.getElementById("nextBtn").addEventListener("click", () => {
     currentIndex++;
     showQuestion();
   } else {
-    confirm("Are you sure you want to submit the quiz?");
-    window.location.href = "../pages/result.html";
+    let result = confirm("Are you sure you want to submit the quiz?");
+
+    if (result) {
+      let correctAnswers = 0;
+
+      questions.forEach((question, index) => {
+        if (userAnswers[index] === question.correct_answer) {
+          correctAnswers++;
+        }
+      });
+
+      let totalQuestions = questions.length;
+      let wrongAnswers = totalQuestions - correctAnswers;
+      let percentage = Math.round((correctAnswers / totalQuestions) * 100);
+
+      let quizResult = {
+        totalQuestions,
+        correctAnswers,
+        wrongAnswers,
+        percentage,
+        questions: questions.map((question, index) => ({
+          question: question.question,
+          selectedAnswer: userAnswers[index] || "",
+          correctAnswer: question.correct_answer,
+        })),
+      };
+
+      sessionStorage.setItem("quizResult", JSON.stringify(quizResult));
+      window.location.href = "../pages/result.html";
+    }
   }
 });
 
@@ -126,6 +154,8 @@ function updateProgress() {
   document.getElementById("progressPercentage").innerText =
     `${Math.round(percentage)}% Complete`;
 }
+
+
 
 // Initialize quiz
 startQuiz();
