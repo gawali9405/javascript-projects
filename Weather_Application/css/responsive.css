@@ -1,0 +1,289 @@
+@media (min-width: 1051px) and (max-height: 760px) {
+  .dashboard {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .main-content {
+    gap: 12px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .dashboard {
+    grid-template-columns: 82px minmax(0, 1fr);
+    gap: 14px;
+    width: calc(100% - 32px);
+    margin: 16px auto;
+    min-height: calc(100vh - 32px);
+  }
+
+  .sidebar {
+    top: 16px;
+    height: calc(100vh - 32px);
+    min-height: 520px;
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+
+  .brand-icon {
+    font-size: 39px;
+  }
+
+  .nav-link {
+    justify-content: center;
+    padding: 0 8px;
+  }
+
+  .nav-link span,
+  .sidebar-tagline {
+    display: none;
+  }
+
+  .nav-link i {
+    font-size: 18px;
+  }
+
+  .main-content {
+    padding: 16px;
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sun-card {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 650px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .dashboard {
+    display: flex;
+    width: min(100% - 20px, 520px);
+    min-height: 0;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+    margin: 10px auto;
+  }
+
+  .sidebar {
+    position: static;
+    height: auto;
+    min-height: 0;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 9px 12px;
+    border-radius: 16px;
+  }
+
+  .brand {
+    display: flex;
+    gap: 7px;
+  }
+
+  .brand-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 27px;
+  }
+
+  .brand-name {
+    font-size: 12px;
+    text-align: left;
+  }
+
+  .navigation {
+    display: flex;
+    width: auto;
+    gap: 3px;
+    margin: 0;
+  }
+
+  .nav-link {
+    min-width: 37px;
+    min-height: 38px;
+    padding: 0 8px;
+    border-radius: 11px;
+  }
+
+  .nav-link span {
+    display: none;
+  }
+
+  .nav-link:hover {
+    transform: translateY(-2px);
+  }
+
+  .nav-link i {
+    width: auto;
+    font-size: 15px;
+  }
+
+  .main-content {
+    gap: 12px;
+    padding: 12px;
+    border-radius: 19px;
+  }
+
+  .topbar {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .search-form {
+    width: 100%;
+    min-height: 43px;
+  }
+
+  .date-pill {
+    min-height: 38px;
+    justify-content: center;
+    font-size: 11px;
+  }
+
+  .hero-card {
+    min-height: 230px;
+    padding: 20px 16px 13px;
+    background-position: center, 59% center;
+  }
+
+  .hero-content {
+    gap: 12px;
+  }
+
+  .hero-condition-icon {
+    width: 60px;
+    flex-basis: 60px;
+    font-size: 45px;
+  }
+
+  .hero-copy h1 {
+    font-size: 25px;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+  }
+
+  .condition-label {
+    font-size: 14px;
+  }
+
+  .temperature {
+    font-size: clamp(49px, 14vw, 66px);
+  }
+
+  .feels-like {
+    font-size: 13px;
+  }
+
+  .air-quality {
+    gap: 8px;
+    padding: 7px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+  }
+
+  .metric-grid {
+    gap: 8px;
+  }
+
+  .metric-card {
+    min-height: 70px;
+    gap: 9px;
+    padding: 10px;
+    border-radius: 14px;
+  }
+
+  .metric-icon {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+    font-size: 18px;
+  }
+
+  .metric-card h2 {
+    font-size: 11px;
+  }
+
+  .metric-card p {
+    font-size: clamp(12px, 3.4vw, 15px);
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .sun-card {
+    grid-column: auto;
+  }
+
+  .detail-card {
+    min-height: 128px;
+    padding: 14px;
+  }
+
+  .wind-content,
+  .cloud-content {
+    justify-content: flex-start;
+    gap: 30px;
+  }
+
+  .cloud-content {
+    margin-left: 10px;
+  }
+
+  .condition-banner {
+    min-height: 50px;
+    gap: 9px;
+    padding: 9px 13px;
+  }
+
+  .condition-banner p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-name {
+    display: none;
+  }
+
+  .brand-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 23px;
+  }
+
+  .nav-link {
+    min-width: 32px;
+    padding: 0 6px;
+  }
+
+  .metric-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

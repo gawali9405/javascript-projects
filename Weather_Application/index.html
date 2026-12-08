@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A clear, at-a-glance dashboard for current weather conditions."
+    />
+    <title>Weather App | Live Weather Dashboard</title>
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/sidebar.css" />
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/weather.css" />
+    <link rel="stylesheet" href="./css/cards.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+    <script type="module" src="./js/script.js"></script>
+  </head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Weather App home">
+          <span class="brand-icon"><i class="fa-solid fa-cloud-sun"></i></span>
+          <span class="brand-name">Weather<br />App</span>
+        </a>
+
+        <nav class="navigation">
+          <a
+            class="nav-link is-active"
+            href="#home"
+            aria-label="Home"
+            aria-current="page"
+          >
+            <i class="fa-solid fa-house" aria-hidden="true"></i
+            ><span>Home</span>
+          </a>
+          <a class="nav-link" href="#details" aria-label="Forecast">
+            <i class="fa-solid fa-chart-column" aria-hidden="true"></i
+            ><span>Forecast</span>
+          </a>
+          <a class="nav-link" href="#location" aria-label="Location">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i
+            ><span>Location</span>
+          </a>
+          <a class="nav-link" href="#about" aria-label="About">
+            <i class="fa-solid fa-circle-info" aria-hidden="true"></i
+            ><span>About</span>
+          </a>
+        </nav>
+
+        <p class="sidebar-tagline">Check the weather,<br />plan your day!</p>
+      </aside>
+
+      <main class="main-content" id="home">
+        <header class="topbar" id="location">
+          <form class="search-form" id="search-form" role="search">
+            <i
+              class="fa-solid fa-location-dot search-location-icon"
+              aria-hidden="true"
+            ></i>
+            <label class="sr-only" for="city-search">Search city</label>
+            <input
+              id="city-search"
+              name="city"
+              type="search"
+              placeholder="Search city..."
+              autocomplete="off"
+              required
+            />
+            <button
+              class="search-button"
+              type="submit"
+              aria-label="Search weather"
+            >
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+          </form>
+
+          <div class="date-pill">
+            <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+            <time id="current-date">--</time>
+            <span class="date-separator" aria-hidden="true">·</span>
+            <time id="current-time">--</time>
+            <button
+              class="refresh-button"
+              id="refresh-button"
+              type="button"
+              aria-label="Refresh weather"
+            >
+              <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+            </button>
+          </div>
+        </header>
+
+        <p
+          class="status-message"
+          id="status-message"
+          role="status"
+          aria-live="polite"
+        >
+          Loading weather...
+        </p>
+
+        <section class="hero-card" aria-labelledby="city-name">
+          <div class="hero-content">
+            <div class="hero-condition-icon" aria-hidden="true">
+              <i id="condition-icon" class="fa-solid fa-cloud-sun"></i>
+            </div>
+            <div class="hero-copy">
+              <p class="eyebrow">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Current weather
+              </p>
+              <h1 id="city-name">--</h1>
+              <p class="condition-label" id="condition-label">--</p>
+              <p class="temperature">
+                <span id="temperature">--</span
+                ><span class="temperature-unit">°C</span>
+              </p>
+              <p class="feels-like">
+                Feels like <strong id="feels-like">--</strong>°C
+              </p>
+            </div>
+          </div>
+          <p class="air-quality" id="air-quality">
+            <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+            <span>Air quality details will appear here.</span>
+          </p>
+        </section>
+
+        <section class="metric-grid" aria-label="Weather at a glance">
+          <article class="metric-card accent-coral">
+            <span class="metric-icon"
+              ><i class="fa-solid fa-temperature-half" aria-hidden="true"></i
+            ></span>
+            <div>
+              <h2>Min / Max</h2>
+              <p>
+                <span id="temp-min">--</span>°C
+                <span class="value-divider">/</span>
+                <span id="temp-max">--</span>°C
+              </p>
+            </div>
+          </article>
+          <article class="metric-card accent-blue">
+            <span class="metric-icon"
+              ><i class="fa-solid fa-droplet" aria-hidden="true"></i
+            ></span>
+            <div>
+              <h2>Humidity</h2>
+              <p><span id="humidity">--</span>%</p>
+            </div>
+          </article>
+          <article class="metric-card accent-teal">
+            <span class="metric-icon"
+              ><i class="fa-solid fa-gauge-high" aria-hidden="true"></i
+            ></span>
+            <div>
+              <h2>Pressure</h2>
+              <p><span id="pressure">--</span> hPa</p>
+            </div>
+          </article>
+          <article class="metric-card accent-purple">
+            <span class="metric-icon"
+              ><i class="fa-solid fa-eye" aria-hidden="true"></i
+            ></span>
+            <div>
+              <h2>Visibility</h2>
+              <p><span id="visibility">--</span> m</p>
+            </div>
+          </article>
+        </section>
+
+        <section
+          class="detail-grid"
+          id="details"
+          aria-label="More weather details"
+        >
+          <article class="detail-card wind-card">
+            <h2>
+              <i
+                class="fa-solid fa-wind detail-heading-icon"
+                aria-hidden="true"
+              ></i>
+              Wind details
+            </h2>
+            <div class="wind-content">
+              <i
+                class="fa-solid fa-wind wind-illustration"
+                aria-hidden="true"
+              ></i>
+              <div class="detail-values">
+                <p>
+                  <span>Speed</span
+                  ><strong><span id="wind-speed">--</span> m/s</strong>
+                </p>
+                <p>
+                  <span>Direction</span><strong id="wind-direction">--</strong>
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="detail-card clouds-card">
+            <h2>
+              <i
+                class="fa-solid fa-cloud detail-heading-icon"
+                aria-hidden="true"
+              ></i>
+              Clouds
+            </h2>
+            <div class="cloud-content">
+              <i
+                class="fa-solid fa-cloud cloud-illustration"
+                aria-hidden="true"
+              ></i>
+              <div>
+                <strong class="large-value"
+                  ><span id="cloud-cover">--</span>%</strong
+                ><span class="detail-caption">Cloud cover</span>
+              </div>
+            </div>
+          </article>
+          <article class="detail-card sun-card">
+            <h2>
+              <i
+                class="fa-solid fa-sun detail-heading-icon"
+                aria-hidden="true"
+              ></i>
+              Sunrise &amp; sunset
+            </h2>
+            <div class="sun-times">
+              <div class="sun-time">
+                <i class="fa-solid fa-sun sunrise-icon" aria-hidden="true"></i>
+                <strong id="sunrise">--:--</strong><span>Sunrise</span>
+              </div>
+              <div class="sun-time">
+                <i class="fa-solid fa-sun sunset-icon" aria-hidden="true"></i>
+                <strong id="sunset">--:--</strong><span>Sunset</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <footer class="condition-banner" id="about">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <p>Weather condition: <strong id="banner-condition">--</strong></p>
+          <span class="banner-skyline" aria-hidden="true"></span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
